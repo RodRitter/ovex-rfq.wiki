@@ -1,7 +1,0 @@
-# Wiki
-
-## Getting Started
-
-## API
-
-## 
