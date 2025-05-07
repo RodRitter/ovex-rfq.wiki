@@ -10,7 +10,7 @@ Welcome! This quick guide will get you up and running for development and testin
   ```
 - **VSCode** — [Download](https://code.visualstudio.com/)
 
-### VSCode Extensions:
+### VSCode Extensions
 
 - **ESLint**
 - **Prettier** (make sure `formatOnSave` setting in VSCode is active)
